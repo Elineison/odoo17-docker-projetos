@@ -1,0 +1,10 @@
+# Ignorar dados do Odoo e do Postgres (que estão nos volumes do Docker)
+/odoo-data/
+/postgres-data/
+
+# Ignorar arquivos de cache do Python
+__pycache__/
+*.pyc
+
+# Ignorar arquivos do VS Code
+.vscode/
